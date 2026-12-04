@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio de Wilder, desarrollador web en formación. Conoce su primer proyecto y contáctalo para oportunidades y colaboraciones.">
+    <title>Wilder | Portafolio de desarrollo web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="nav container" aria-label="Navegación principal">
+            <a class="logo" href="#inicio" aria-label="Ir al inicio">Wilder<span>.</span></a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+                <span class="sr-only">Abrir menú</span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a class="nav-cta" href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div class="hero-content container">
+                <div class="hero-copy">
+                    <p class="eyebrow">Portafolio de desarrollo web</p>
+                    <h1>Wilder</h1>
+                    <p class="hero-lead">Desarrollador web en formación, buscando mis primeras oportunidades para crear sitios claros y adaptables.</p>
+                    <div class="hero-actions">
+                        <a class="button button-primary" href="#proyectos">Ver mi proyecto</a>
+                        <a class="button button-secondary" href="#contacto">Hablemos</a>
+                    </div>
+                </div>
+                <div class="hero-card" aria-label="Presentación personal">
+                    <div class="avatar" aria-hidden="true">W</div>
+                    <p>Desarrollo web</p>
+                    <strong>En formación</strong>
+                </div>
+            </div>
+        </section>
+
+        <section class="section container" id="sobre-mi">
+            <div class="section-heading">
+                <p class="eyebrow">Sobre mí</p>
+                <h2>Estoy dando mis primeros pasos en desarrollo web</h2>
+            </div>
+            <div class="about-grid">
+                <article class="card">
+                    <h3>Mi objetivo</h3>
+                    <p>Aprendo a crear páginas web accesibles, ordenadas y fáciles de usar con tecnologías web.</p>
+                </article>
+                <article class="card">
+                    <h3>Cómo trabajo</h3>
+                    <p>Practico con proyectos reales, cuido los detalles y sigo mejorando a partir de cada reto.</p>
+                </article>
+                <article class="card">
+                    <h3>Qué busco</h3>
+                    <p>Mis primeras oportunidades, prácticas o proyectos pequeños para seguir creciendo y aportar.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" id="proyectos">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">Portafolio</p>
+                    <h2>Un proyecto para mostrar lo que voy aprendiendo</h2>
+                </div>
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <div class="project-topline">
+                            <span class="project-number">Proyecto personal</span>
+                            <span class="project-status">En formación</span>
+                        </div>
+                        <h3>Mi portafolio web</h3>
+                        <p>Una página adaptable para presentarme, compartir lo que estoy aprendiendo y facilitar el contacto.</p>
+                        <ul class="tag-list" aria-label="Tecnologías utilizadas">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                        </ul>
+                        <a class="project-link" href="#contacto">Consultar sobre un proyecto <span aria-hidden="true">→</span></a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section interests" id="habilidades">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">Habilidades</p>
+                    <h2>Tecnologías que estoy aprendiendo</h2>
+                </div>
+                <div class="interest-grid">
+                    <article class="interest-item">
+                        <span>01</span>
+                        <h3>HTML y CSS</h3>
+                        <p>Estructura de páginas y estilos adaptables a diferentes pantallas.</p>
+                    </article>
+                    <article class="interest-item">
+                        <span>02</span>
+                        <h3>JavaScript</h3>
+                        <p>Fundamentos e interacciones sencillas para páginas web.</p>
+                    </article>
+                    <article class="interest-item">
+                        <span>03</span>
+                        <h3>Supabase</h3>
+                        <p>Practicando cómo conectar formularios con una base de datos.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section container" id="contacto">
+            <div class="contact-grid">
+                <div class="contact-copy">
+                    <p class="eyebrow">Contacto</p>
+                    <h2>¿Tienes una oportunidad o proyecto?</h2>
+                    <p>Cuéntame qué necesitas. Estoy buscando mis primeras oportunidades en desarrollo web.</p>
+                </div>
+                <form class="contact-form" id="formulario">
+                    <div class="form-row">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" name="nombre" required minlength="2" maxlength="80" placeholder="Tu nombre">
+                    </div>
+                    <div class="form-row">
+                        <label for="correo">Correo electrónico</label>
+                        <input type="email" id="correo" name="correo" placeholder="nombre@correo.com">
+                    </div>
+                    <div class="form-row">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" maxlength="500" placeholder="Escribe tu mensaje"></textarea>
+                    </div>
+                    <button class="button button-primary" type="submit">Enviar mensaje</button>
+                    <p class="form-status" id="respuesta" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; <span id="year"></span> Wilder. Todos los derechos reservados.</p>
+            <a href="#inicio">Volver arriba</a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+</body>
+</html>
